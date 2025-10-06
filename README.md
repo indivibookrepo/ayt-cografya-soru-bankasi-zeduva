@@ -1,0 +1,1 @@
+# ayt-cografya-soru-bankasi-zeduva
